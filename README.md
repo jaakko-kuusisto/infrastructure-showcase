@@ -51,8 +51,8 @@ acceptance of generated code.
 
 ## Related projects
 
-- [Dwarf C](../dwarfc-showcase)
-- [Dwarf Engine](../engine-showcase)
+- [Dwarf C](https://github.com/jaakko-kuusisto/dwarfc-showcase)
+- [Dwarf Engine](https://github.com/jaakko-kuusisto/engine-showcase)
 
 ## Evidence
 
